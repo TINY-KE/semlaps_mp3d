@@ -1,0 +1,370 @@
+pretrained/
+checkpoints/
+
+# ============================
+# 操作系统生成的文件
+# ============================
+# Windows
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+*~
+
+# ============================
+# Python
+# ============================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# operating system-related
+*.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+[Tt]humbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+
+# ============================
+# 机器学习/深度学习
+# ============================
+# 预训练模型
+pretrained/
+*.pth
+*.pth.tar
+*.ckpt
+*.bin
+*.safetensors
+
+# 检查点
+checkpoints/
+exps/
+logs/
+outputs/
+results/
+runs/
+
+# 数据集
+data/
+datasets/
+scannet/
+slamcore/
+SMR/
+*.sens
+*.ply
+*.json
+*.zip
+*.npz
+*.h5
+*.hdf5
+*.npy
+*.mat
+
+# 大文件
+*.tar.gz
+*.tar.bz2
+*.tgz
+*.7z
+*.rar
+*.zip
+
+# 临时文件
+temp/
+tmp/
+*.tmp
+*.temp
+.cache/
+
+# 配置文件
+config.yaml
+config.yml
+*.config
+local_settings.py
+secrets.py
+
+# 日志文件
+*.log
+log/
+logs/
+
+# 实验目录
+exp/
+experiments/
+experiment/
+trial/
+run/
+
+# 可视化结果
+visualization/
+viz/
+figures/
+images/*.png
+images/*.jpg
+*.mp4
+*.avi
+*.gif
+
+# ============================
+# IDE
+# ============================
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# PyCharm
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries
+.idea/vcs.xml
+.idea/jsLibraryMappings.xml
+.idea/dataSources.ids
+.idea/dataSources.xml
+.idea/dataSources.local.xml
+.idea/sqlDataSources.xml
+.idea/dynamic.xml
+.idea/uiDesigner.xml
+.idea/aws.xml
+.idea/shelf/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Eclipse
+.settings/
+.metadata/
+.loadpath
+.recommenders
+.project
+.classpath
+.factorypath
+.buildpath
+.springBeans
+
+# NetBeans
+nbproject/
+nb-configuration.xml
+
+# Visual Studio
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.opensdf
+*.sdf
+_ReSharper*/
+*.db
+*.DotSettings.user
+*.user
+*.userosscache
+*.sln.docstates
+*.Backup.*
+
+# MyProject
+MyProject.sln
+MyProject.v11.suo
+MyProject.v12.suo
+MyProject.Test.v11.suo
+MyProject.Test.v12.suo
+
+# ============================
+# 项目特定文件
+# ============================
+# 下载的示例数据
+scene0645_00/
+kitchen1/
+
+# 提取的ScanNet数据
+scans/*/color/
+scans/*/depth/
+scans/*/pose/
+scans/*/intrinsic/
+
+# 中间处理文件
+image_pairs/
+segments/
+labels_3D/
+meshes/
+fragments/
+*.ply
+*.obj
+*.off
+*.stl
+
+# 训练中间产物
+*.pkl
+*.pickle
+*.csv
+*.tsv
+*.xlsx
+*.xls
+
+# 编译的C++扩展
+*.so
+*.dll
+*.dylib
+
+# ============================
+# 其他
+# ============================
+# 加密/密钥文件
+*.key
+*.pem
+*.crt
+*.cert
+*.pub
+*.secret
+*.private
+config_secret.yaml
+credentials.json
+service_account.json
+
+# 文档
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.odt
